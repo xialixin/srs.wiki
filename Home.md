@@ -154,11 +154,11 @@
 ###   SRS-GB28181 WEB DEMO
 srs提供一个简单GB28181功能演示web页面，可以对接查看sip会话，查询设备列表，请求设备推流，停止推流等。也可以看查媒体通道播放流。web页面是通过SRS Gb28181提供api实现。  
 演示界面
-![](srs_gb28181_demo.jpg)
+![](https://github.com/xialixin/srs_code_note/blob/master/doc/srs_gb28181_demo.jpg)
 RTMP播放
-![](srs_gb28181_demo_rtmp.jpg)
+![](https://github.com/xialixin/srs_code_note/blob/master/doc/srs_gb28181_demo_rtmp.jpg)
 RTC播放
-![](srs_gb28181_demo_rtc.jpg)
+![](https://github.com/xialixin/srs_code_note/blob/master/doc/srs_gb28181_demo_rtc.jpg)
 
 ####    web demo配置
 demo页面源代码位置srs/trunk/research/players/srs_ gb28281.html  
